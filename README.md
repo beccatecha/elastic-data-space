@@ -92,3 +92,5 @@ This repository is an exploratory theoretical prototype. I am actively looking f
 3. **Applications:** Modeling market carrying capacity, echo-chamber fracture in social networks, or multi-agent consensus breaking.
 
 *Built by Rebecca Borichevsky — inspired by a dream about sticks and rubber bands*
+
+*The mathematical formulation was developed through AI-assisted exploration and has not been independently validated.*
