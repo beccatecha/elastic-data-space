@@ -91,6 +91,9 @@ This repository is an exploratory theoretical prototype. I am actively looking f
 2. **Analytical Density Closed Forms:** Characterizing the exact tail behavior and jump discontinuities of 1D/2D Tensile Recoil Distributions.
 3. **Applications:** Modeling market carrying capacity, echo-chamber fracture in social networks, or multi-agent consensus breaking.
 
-*Built by Rebecca Borichevsky — inspired by a dream about sticks and rubber bands*
+## Formal Verification (`formalization/`)
 
-*The mathematical formulation was developed through AI-assisted exploration and has not been independently validated.*
+To ensure the discrete mechanics of the model were logically sound rather than AI-generated hand-waving, core structural and energetic invariants—including non-negative Hookean energy, zero-energy equilibrium, Regime I intactness, strict energy release on fracture, and the neighbor headroom bound for auto-healing ($\Delta f \le \sum (\tau_{\max} - f_i)$)—were formalized through AI-assisted proof generation and **mechanically verified by Lean 4's kernel** (`formalization/`).
+
+*Built by Rebecca Borichevsky — inspired by a dream about sticks and rubber bands.*  
+*Transparency Note: The mathematical formulation, simulation code, and Lean 4 proofs were developed through AI-assisted exploration. While Lean's kernel verifies the internal logic of the 8 discrete theorems, the continuum dynamics and real-world domain applications remain unvalidated exploratory research.*
